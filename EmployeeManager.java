@@ -4,6 +4,20 @@ import java.util.*;
 
 public class EmployeeManager {
     public static void main(String[] args) {
+
+     if (args.length == 0) {
+            System.out.println("Error: No arguments provided.");
+            System.out.println("Usage: java EmployeeManager [option]");
+            System.out.println("Options:");
+            System.out.println("  l           - Load and display all employees");
+            System.out.println("  s           - Show a random employee");
+            System.out.println("  +Name       - Add a new employee");
+            System.out.println("  ?Name       - Search for an employee");
+            System.out.println("  c           - Count total employees");
+            System.out.println("  uName       - Update an employee to 'Updated'");
+            System.out.println("  dName       - Delete an employee");
+            return; 
+        }
         // Check arguments
         if (args[0].equals("l")) {
             System.out.println("Loading data ...");
